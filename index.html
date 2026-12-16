@@ -13,94 +13,130 @@
         }
 
         body {
-            font-family: 'Segoe UI', sans-serif;
+            font-family: 'Segoe UI', Arial, sans-serif;
             background: #101d35;
-            color: white;
+            color: #f1f5f9;
+            min-height: 100vh;
         }
 
         header {
             background: linear-gradient(135deg, #173c68, #087e91);
+            padding: 55px 20px;
             text-align: center;
-            padding: 65px 20px;
             border-bottom: 4px solid #f5c75e;
         }
 
         header h1 {
+            color: #f5c75e;
             font-size: 38px;
             margin-bottom: 12px;
         }
 
         header p {
-            color: #d8f5ff;
             font-size: 17px;
+            color: #e0f7fa;
         }
 
-        .contenedor {
+        main {
             max-width: 1050px;
             margin: 40px auto;
             padding: 20px;
         }
 
         .presentacion {
-            background: #1b3152;
-            padding: 28px;
-            border-radius: 15px;
-            margin-bottom: 30px;
-            border-left: 5px solid #2dd4bf;
+            text-align: center;
+            margin-bottom: 40px;
         }
 
-        h2 {
-            color: #5eead4;
-            margin-bottom: 18px;
+        .presentacion h2 {
+            color: #2dd4bf;
+            font-size: 28px;
+            margin-bottom: 12px;
         }
 
-        .tarjetas {
+        .presentacion p {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .titulo-seccion {
+            color: #f5c75e;
+            text-align: center;
+            font-size: 27px;
+            margin-bottom: 25px;
+        }
+
+        .contenedor {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
         }
 
         .tarjeta {
-            background: #1b3152;
+            background: #1b2c49;
             padding: 25px;
-            border-radius: 15px;
-            border: 1px solid #31577d;
+            border-radius: 16px;
+            border: 1px solid #2dd4bf;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.25);
             transition: 0.3s;
         }
 
         .tarjeta:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
             border-color: #f5c75e;
         }
 
         .tarjeta h3 {
-            color: #f5c75e;
-            margin-bottom: 12px;
+            color: #2dd4bf;
+            font-size: 21px;
+            margin-bottom: 15px;
         }
 
         .tarjeta p {
-            color: #d2deed;
-            line-height: 1.6;
+            color: #dbeafe;
+            line-height: 1.9;
+            margin-bottom: 18px;
         }
 
         .estado {
             display: inline-block;
-            margin-top: 15px;
-            color: #5eead4;
-            font-size: 13px;
+            color: #f5c75e;
             font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .boton {
+            display: inline-block;
+            text-decoration: none;
+            background: linear-gradient(135deg, #2dd4bf, #0e9f9a);
+            color: #102033;
+            font-weight: bold;
+            padding: 12px 20px;
+            border-radius: 9px;
+            transition: 0.3s;
+        }
+
+        .boton:hover {
+            background: #f5c75e;
+            transform: scale(1.04);
         }
 
         footer {
             text-align: center;
-            padding: 30px;
-            color: #a9bdd5;
-            border-top: 1px solid #31577d;
+            background: #0a1426;
+            padding: 25px;
+            margin-top: 50px;
+            border-top: 2px solid #2dd4bf;
+            color: #cbd5e1;
         }
 
-        @media(max-width: 600px) {
+        @media (max-width: 600px) {
             header h1 {
                 font-size: 29px;
+            }
+
+            main {
+                padding: 15px;
             }
         }
     </style>
@@ -110,55 +146,75 @@
 
     <header>
         <h1>MI PORTAFOLIO ACADÉMICO</h1>
-        <p>Programación | Proyectos y actividades académicas</p>
+        <p>Programación | Trabajos y Evaluaciones</p>
     </header>
 
-    <main class="contenedor">
+    <main>
 
         <section class="presentacion">
             <h2>¡Bienvenido a mi portafolio!</h2>
+
             <p>
-                En este espacio presento mis trabajos, prácticas,
-                actividades y proyectos desarrollados durante
-                mi formación académica.
+                Hola, soy <strong>César Eduardo Guevara Saucedo</strong>.
+                <br>
+                En este espacio presento mis trabajos, prácticas y
+                evaluaciones desarrolladas durante el curso de Programación.
+                <br>
+                Año académico 2026.
             </p>
-            <br>
-            <p><strong>Estudiante:</strong> César Eduardo Guevara Saucedo</p>
-            <p><strong>Curso:</strong> Programación</p>
-            <p><strong>Año académico:</strong> 2026</p>
         </section>
 
-        <h2>Mis trabajos académicos</h2>
+        <h2 class="titulo-seccion">MIS TRABAJOS ACADÉMICOS</h2>
 
-        <section class="tarjetas">
+        <section class="contenedor">
 
             <article class="tarjeta">
                 <h3>Semana 1</h3>
-                <p>Prácticas y actividades de la primera semana.</p>
+                <p>
+                    Trabajos y actividades desarrolladas durante
+                    la primera semana.
+                </p>
                 <span class="estado">Próximamente</span>
             </article>
 
             <article class="tarjeta">
                 <h3>Semana 2</h3>
-                <p>Ejercicios y actividades de la segunda semana.</p>
+                <p>
+                    Prácticas y ejercicios realizados durante
+                    la segunda semana.
+                </p>
                 <span class="estado">Próximamente</span>
             </article>
 
             <article class="tarjeta">
                 <h3>Semana 3</h3>
-                <p>Prácticas y trabajos desarrollados en clase.</p>
+                <p>
+                    Actividades y proyectos correspondientes
+                    a la tercera semana.
+                </p>
                 <span class="estado">Próximamente</span>
             </article>
 
             <article class="tarjeta">
                 <h3>Evaluación 1</h3>
+
                 <p>
                     Ejercicio 1: Planilla de sueldos.<br>
                     Ejercicio 2: Fibonacci y factorial.<br>
                     Ejercicio 3: Registro de empleados.<br>
-                    Ejercicio 4: Próximamente.
+                    Ejercicio 4: Ejercicio desarrollado.
                 </p>
-                <span class="estado">En desarrollo</span>
+
+                <a
+                    href="https://github.com/cguevaras232-pixel/Evaluacion1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="boton">
+                    Ver Evaluación 1
+                </a>
+
+                <br>
+                <span class="estado">Completada</span>
             </article>
 
         </section>
@@ -167,11 +223,8 @@
 
     <footer>
         <p>© 2026 - Portafolio Académico | Programación</p>
+        <p>César Eduardo Guevara Saucedo</p>
     </footer>
 
 </body>
 </html>
-<a href="https://github.com/cguevaras232-pixel/Evaluacion1"
-   target="_blank" class="boton">
-   Ver Evaluación 1
-</a>
