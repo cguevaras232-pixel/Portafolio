@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Académico</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #101d35;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(135deg, #173c68, #087e91);
+            text-align: center;
+            padding: 65px 20px;
+            border-bottom: 4px solid #f5c75e;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #d8f5ff;
+            font-size: 17px;
+        }
+
+        .contenedor {
+            max-width: 1050px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .presentacion {
+            background: #1b3152;
+            padding: 28px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border-left: 5px solid #2dd4bf;
+        }
+
+        h2 {
+            color: #5eead4;
+            margin-bottom: 18px;
+        }
+
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background: #1b3152;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #31577d;
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            border-color: #f5c75e;
+        }
+
+        .tarjeta h3 {
+            color: #f5c75e;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p {
+            color: #d2deed;
+            line-height: 1.6;
+        }
+
+        .estado {
+            display: inline-block;
+            margin-top: 15px;
+            color: #5eead4;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #a9bdd5;
+            border-top: 1px solid #31577d;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MI PORTAFOLIO ACADÉMICO</h1>
+        <p>Programación | Proyectos y actividades académicas</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="presentacion">
+            <h2>¡Bienvenido a mi portafolio!</h2>
+            <p>
+                En este espacio presento mis trabajos, prácticas,
+                actividades y proyectos desarrollados durante
+                mi formación académica.
+            </p>
+            <br>
+            <p><strong>Estudiante:</strong> César Eduardo Guevara Saucedo</p>
+            <p><strong>Curso:</strong> Programación</p>
+            <p><strong>Año académico:</strong> 2026</p>
+        </section>
+
+        <h2>Mis trabajos académicos</h2>
+
+        <section class="tarjetas">
+
+            <article class="tarjeta">
+                <h3>Semana 1</h3>
+                <p>Prácticas y actividades de la primera semana.</p>
+                <span class="estado">Próximamente</span>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Semana 2</h3>
+                <p>Ejercicios y actividades de la segunda semana.</p>
+                <span class="estado">Próximamente</span>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Semana 3</h3>
+                <p>Prácticas y trabajos desarrollados en clase.</p>
+                <span class="estado">Próximamente</span>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Evaluación 1</h3>
+                <p>
+                    Ejercicio 1: Planilla de sueldos.<br>
+                    Ejercicio 2: Fibonacci y factorial.<br>
+                    Ejercicio 3: Registro de empleados.<br>
+                    Ejercicio 4: Próximamente.
+                </p>
+                <span class="estado">En desarrollo</span>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Portafolio Académico | Programación</p>
+    </footer>
+
+</body>
+</html>
